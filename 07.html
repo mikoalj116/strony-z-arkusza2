@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>07 strona</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+
+        .mapa-header {
+            height: 200px; 
+            background-color: #55a852; 
+            background-position: center top; 
+            border-bottom: 3px solid #666;
+        }
+
+   
+        .content-container {
+            display: flex;
+            flex-grow: 1; 
+        }
+
+        .lewa-kolumna {
+            width: 30%;
+            background-color: #f7a87e; 
+            padding: 20px;
+            box-sizing: border-box;
+            border-right: 2px solid #999;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between; 
+        }
+        .prawa-kolumna {
+            width: 70%; 
+            background-color: #f7a87e;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .formularz-sekcja p {
+            margin-top: 0;
+            font-weight: bold;
+        }
+
+        .formularz-sekcja input[type="text"] {
+            padding: 8px;
+            width: 80%;
+            margin-right: 10px;
+            border: 1px solid #999;
+        }
+
+        .formularz-sekcja button {
+            padding: 8px 15px;
+            background-color: #f0f0f0;
+            border: 1px solid #999;
+            cursor: pointer;
+        }
+
+        .formularz-sekcja button:hover {
+            background-color: #ddd;
+        }
+
+        .stopka {
+            font-size: 0.9em;
+            color: #333;
+            border-top: 1px solid #999;
+            padding-top: 10px;
+            margin-top: 20px; 
+        }
+
+
+        .naglowek-wyniki {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mapa-header" title="Mapa Polski Północnej">
+        </div>
+
+    <div class="content-container">
+
+        <div class="lewa-kolumna">
+            <div class="formularz-sekcja">
+                <p>Podaj początek nazwy miasta</p>
+                <input type="text" id="nazwaMiasta" name="nazwaMiasta" value="">
+                <button type="submit">Szukaj</button>
+            </div>
+
+            <div class="stopka">
+                <p>Egzamin INF.03</p>
+                <p>Autor: 00000000000</p>
+            </div>
+        </div>
+
+        <div class="prawa-kolumna">
+            <h2 class="naglowek-wyniki">Wyniki wyszukiwania miast z uwzględnieniem filtra:</h2>
+            </div>
+
+    </div>
+
+</body>
+</html>

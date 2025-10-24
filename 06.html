@@ -1,0 +1,150 @@
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pozycyjne systemy liczbowe</title>
+<style>
+    body {
+        background-color: crimson;
+        font-family: "Georgia", serif;
+        color: white;
+        margin: 0;
+        padding: 0;
+    }
+
+    h1 {
+        text-align: center;
+        color: white;
+        margin-top: 20px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: space-around;
+        margin: 20px;
+    }
+
+    .table-section, .converter, .dictionary {
+        background-color: brown;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .table-section table {
+        border-collapse: collapse;
+        width: 150px;
+    }
+
+    th, td {
+        border: 1px solid whitesmoke;
+        text-align: center;
+        padding: 5px;
+    }
+
+    th {
+        background-color: brown;
+    }
+
+    input[type="number"] {
+        padding: 5px;
+        border-radius: 4px;
+        border: none;
+        width: 120px;
+    }
+
+    button {
+        padding: 5px 10px;
+        background-color: darkred;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: brown;
+    }
+
+    #wynik {
+        margin-top: 10px;
+        font-style: italic;
+    }
+
+    .dictionary {
+        width: 300px;
+        overflow-y: auto;
+        height: 250px;
+    }
+
+    a {
+        color: lightblue;
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 14px;
+        color: whitesmoke;
+    }
+
+    .logo {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        font-size: 40px;
+        font-weight: bold;
+        color: blue;
+    }
+</style>
+</head>
+<body>
+    <div class="logo">D</div>
+
+    <h1>Pozycyjne systemy liczbowe</h1>
+
+    <div class="container">
+        <div class="table-section">
+            <table>
+                <tr><th>HEX</th><th>BIN</th><th>DEC</th></tr>
+                <tr><td>A</td><td>1010</td><td>10</td></tr>
+                <tr><td>B</td><td>1011</td><td>11</td></tr>
+                <tr><td>C</td><td>1100</td><td>12</td></tr>
+                <tr><td>D</td><td>1101</td><td>13</td></tr>
+                <tr><td>E</td><td>1110</td><td>14</td></tr>
+                <tr><td>F</td><td>1111</td><td>15</td></tr>
+            </table>
+        </div>
+
+        <div class="converter">
+            <input type="number" id="decimal" placeholder="Wpisz liczbę dziesiętną">
+            <button onclick="convertToBinary()">Przelicz na binarny</button>
+            <div id="wynik">Brak obliczeń</div>
+        </div>
+
+        <div class="dictionary">
+            <h3>Słowniczek</h3>
+            <p><b>Binarny</b><br>
+            pozycyjny system liczbowy, w którym podstawą jest liczba 2, a do zapisu liczb potrzebne są tylko dwie cyfry: 0 i 1.
+            </p>
+
+            <p><b>Decymalny</b><br>
+            pozycyjny system liczbowy, w którym podstawą jest liczba 10; do zapisu liczb stosuje się 10 cyfr: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9.
+            </p>
+
+            <p><a href="#">Heksadecymalny</a><br>
+            pozycyjny system liczbowy, w którym podstawą jest liczba 16. Do zapisu liczb w tym systemie potrzebne jest szesnaście symboli: 0–9 oraz A–F.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        Stronę opracował: <i>000000000</i>
+    </footer>
+
+
+</body>
+</html>
